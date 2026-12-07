@@ -14,18 +14,18 @@
     "format:check": "oxfmt --check"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
     "aws-amplify": "^6.22.2",
     "solid-icons": "^2.0.0",
-    "solid-js": "^2.0.4"
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "^4.3.5",
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
