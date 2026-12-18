@@ -1,8 +1,8 @@
 [versions]
 agp = "9.5.3"
 awsAuthCognito = "2.43.0"
-cognitoidentity = "1.9.56"
-cognitoidentityprovider = "1.9.56"
+cognitoidentity = "1.9.57"
+cognitoidentityprovider = "1.9.57"
 desugar_jdk_libs = "2.1.5"
 kotlin = "2.5.0"
 coreKtx = "1.19.1"
