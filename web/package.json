@@ -23,11 +23,11 @@
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.7.1",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "postcss": "^8.5.34",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
