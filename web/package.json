@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@solidjs/web": "^2.0.6",
-    "aws-amplify": "^6.22.2",
+    "aws-amplify": "^6.22.3",
     "solid-icons": "^2.0.0",
     "solid-js": "^2.0.6"
   },
@@ -23,11 +23,11 @@
     "@solidjs/vite-plugin": "^3.0.1",
     "@tailwindcss/postcss": "^4.3.5",
     "autoprefixer": "^10.7.1",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.3"
   }
 }
